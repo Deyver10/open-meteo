@@ -495,7 +495,7 @@ export const bom_access_global_ensemble = [
 	'is_day'
 ];
 
-export const meteoswiss = [
+export const meteoswiss_variables = [
 	'temperature_2m',
 	'surface_pressure',
 	'snow_depth',
@@ -544,8 +544,8 @@ export const availableVariables = {
 	ukmo_uk_ensemble_2km: ukmo_2km_variables,
 	gem_global_ensemble: gem_global_variables,
 	bom_access_global_ensemble: bom_access_global_ensemble,
-	meteoswiss_icon_ch1_ensemble: meteoswiss,
-	meteoswiss_icon_ch2_ensemble: meteoswiss
+	meteoswiss_icon_ch1_ensemble: meteoswiss_variables,
+	meteoswiss_icon_ch2_ensemble: meteoswiss_variables
 };
 
 export const hourly = [
